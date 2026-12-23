@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.prod.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+coverage/
+src/api/uploads/file/
